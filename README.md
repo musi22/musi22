@@ -2,204 +2,121 @@
 
 # Hi, I'm Rashmi Shaw 👋
 
-### AI / Backend Engineer · Agent Systems · RAG · Distributed Systems
+**AI / Backend Engineer · Agent Systems · RAG · Distributed Systems**
 
-I build **production-style AI systems** where LLMs interact with tools, policies, databases, streaming infrastructure, and real-world backend workflows.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=700&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+AI+agents;Engineering+scalable+backend+systems;Turning+research+into+production">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=700&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+AI+agents;Engineering+scalable+backend+systems;Turning+research+into+production">
+  <img alt="Animated highlights: Building trustworthy AI agents; engineering scalable backend systems; turning research into production." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=700&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+AI+agents;Engineering+scalable+backend+systems;Turning+research+into+production">
+</picture>
 
-Currently focused on **Agentic AI, LangGraph, FastAPI, RAG, distributed systems, reliability, and AI infrastructure**.
+I build production-minded AI systems where models work with tools, policies, databases, and streaming infrastructure — with the safeguards and evidence needed to trust them.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rashmi%20Shaw-0A66C2?style=flat\&logo=linkedin)](https://www.linkedin.com/in/rashmi-shaw-92b444230)
-[![LeetCode](https://img.shields.io/badge/LeetCode-rinki__2005-FFA116?style=flat\&logo=leetcode\&logoColor=white)](https://leetcode.com/u/rinki_2005/)
-[![GitHub](https://img.shields.io/badge/GitHub-musi22-181717?style=flat\&logo=github)](https://github.com/musi22)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rashmi%20Shaw-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rashmi-shaw-92b444230)
+[![LeetCode](https://img.shields.io/badge/LeetCode-rinki__2005-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/rinki_2005/)
+[![GitHub](https://img.shields.io/badge/GitHub-musi22-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/musi22)
+
+**Open to AI Software, Applied AI, Backend, GenAI / LLM, and Agent Systems roles.**
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻 What I bring
 
-* 🎓 B.Tech in Computer Engineering
-* 🤖 Building **AI agents, RAG platforms and production AI infrastructure**
-* ⚙️ Interested in **backend engineering, distributed systems and real-time systems**
-* 🧠 Working with **LangGraph, FastAPI, PostgreSQL, Redis, Kafka and vector databases**
-* 🏗️ I prefer building complete systems — API, database, agents, evaluation, frontend, infrastructure and tests
-* 🌍 Open to **AI Software Engineer, Applied AI, Backend Engineer, GenAI/LLM Engineer and Agent Systems Engineer** opportunities
-* 🔬 Interested in contributing to open-source AI infrastructure and agent frameworks
+- **Agent engineering:** LangGraph workflows, tool calling, deterministic authorization, human approvals, retrieval verification, evaluation gates, and audit trails.
+- **Backend and distributed systems:** FastAPI services backed by PostgreSQL, Redis, Kafka/Redpanda, WebSockets, vector databases, and search infrastructure.
+- **End-to-end ownership:** Data model, API, orchestration, frontend, tests, observability, benchmarks, and deployment.
+- **Foundation:** B.Tech in Computer Engineering, with a focus on systems that are measurable, secure, and useful in production.
+
+## 📊 Proof at a glance
+
+| Reliable agents | Real-time systems | Production scope |
+|:---:|:---:|:---:|
+| **100% task success** and **0% unauthorized actions** across 20 seeded scenarios | **10,000 events/sec**, **17.09 ms p95**, and zero dropped events in a repository load benchmark | Agents, APIs, databases, UI, evaluation, telemetry, tests, and deployment |
+
+<sub>Benchmarks above are reproducible, repository-reported test results; the project links below include the implementation and evidence.</sub>
 
 ---
 
-# 🚀 Featured Engineering Projects
+## 🚀 Featured systems
 
 ### 🛡️ [Enterprise Agent Trust Platform](https://github.com/musi22/enterprise-agent-trust-platform)
 
-**Reliability + security infrastructure for autonomous enterprise AI agents.**
+[Live console](https://enterprise-ai-web-production.up.railway.app) · [API docs](https://enterprise-ai-api-production.up.railway.app/docs) · [Source](https://github.com/musi22/enterprise-agent-trust-platform)
 
-A production-style agent evaluation platform built around a **9-node LangGraph state machine** with deterministic controls around LLM tool execution.
+A production-style reliability and evaluation platform comparing an unprotected commerce agent with a governed architecture.
 
-**Engineering highlights**
+- Designed a **9-node LangGraph state machine** separating planning, authorization, execution, validation, recovery, evidence, and completion.
+- Added RBAC and tenant boundaries, human approval for high-risk actions, idempotent writes, bounded retries, and a **SHA-256 hash-chain audit ledger**.
+- Across 20 seeded repository scenarios, the guarded agent achieved **100% task success vs 60% for the baseline**, with **0% unauthorized actions**.
 
-* LangGraph agent orchestration
-* FastAPI + Next.js engineering console
-* Deterministic RBAC & authorization policies
-* Human-in-the-loop approval workflows
-* Cross-tenant access protection
-* Idempotent tool execution
-* Retry & fault-recovery mechanisms
-* SHA-256 tamper-evident audit ledger
-* Scenario-based agent evaluation and release gates
-* Dockerized infrastructure
-
-`Python` `LangGraph` `FastAPI` `PostgreSQL` `Redis` `Next.js` `Docker`
+`Python` `LangGraph` `FastAPI` `Async SQLAlchemy` `PostgreSQL` `Redis` `Next.js` `Kafka/Redpanda` `Docker`
 
 ---
 
 ### ⚡ [StreamAlpha](https://github.com/musi22/StreamAlpha)
 
-**Real-time market analytics and streaming infrastructure with an AI copilot.**
+An event-driven market analytics platform and quantitative AI copilot built for high-frequency, browser-delivered updates.
 
-Built an event-driven architecture capable of processing high-frequency market updates through:
+- Built the full path: **market feed → Kafka/Redpanda → FastAPI → Redis/PostgreSQL → WebSockets → browser**.
+- Moved FINOS Perspective WebAssembly processing off the main thread and added Prometheus/Grafana telemetry plus explicit backpressure handling.
+- The repository load benchmark sustained **10,000 events/sec at 17.09 ms p95 with zero dropped events**.
 
-**Market Feed → Kafka → FastAPI → Redis/PostgreSQL → WebSockets → Browser**
-
-Features include:
-
-* Apache Kafka / Redpanda event streaming
-* FastAPI WebSockets
-* Redis caching
-* PostgreSQL persistence
-* Backpressure management
-* FINOS Perspective WebAssembly
-* AI quantitative analysis layer
-* Prometheus + Grafana observability
-* Performance benchmarking up to **10K events/sec**
-
-`Kafka` `FastAPI` `WebSockets` `Redis` `PostgreSQL` `Next.js` `WebAssembly`
+`Python` `FastAPI` `Kafka` `WebSockets` `Redis` `PostgreSQL` `Next.js` `TypeScript` `WebAssembly`
 
 ---
 
 ### 💰 [RevenueGuard](https://github.com/musi22/RevenueGuard)
 
-**Agentic revenue recovery infrastructure for SaaS and commerce systems.**
+A policy-bounded recovery system for payment failures, abandoned carts, churn, and high-value refund disputes.
 
-Designed a system that identifies revenue leakage and routes recovery opportunities through a policy-bounded AI agent.
+- Routes events through deterministic leakage detection, **Expected Recovery Value** scoring, a LangGraph recovery agent, and hard business-policy checks.
+- Uses role-based access, idempotent tools, and human approval before risky concessions can execute.
+- Measures incremental impact with deterministic control/treatment assignment instead of crediting the agent for organic recoveries.
 
-Architecture:
-
-`Events → Leakage Detection → ERV Scoring → Agent → Policy Engine → Recovery Tools`
-
-Includes:
-
-* Payment/revenue leakage detection
-* Expected Recovery Value scoring
-* LangGraph recovery agent
-* Deterministic policy engine
-* Idempotent execution tools
-* Human approval for high-risk actions
-* RBAC
-* Control/treatment experimentation
-* Incremental revenue attribution
-
-`Python` `FastAPI` `LangGraph` `SQLAlchemy` `Next.js` `PostgreSQL`
+`Python` `FastAPI` `LangGraph` `SQLAlchemy` `Pydantic` `PostgreSQL` `Next.js`
 
 ---
 
 ### 🧠 [NexusAgent](https://github.com/musi22/nexus_ai)
 
-**Enterprise multi-agent RAG knowledge platform.**
+A multi-agent RAG platform that turns code, tickets, documents, chat, and PDFs into grounded answers with citations.
 
-Designed to search and reason across engineering knowledge sources such as code, tickets, documentation and conversations.
+- Orchestrates **planner → hybrid retrieval → verification → synthesis** with LangGraph.
+- Combines Qdrant semantic retrieval and Elasticsearch keyword search using Reciprocal Rank Fusion.
+- Streams cited answers and includes connector workflows plus Admin/Manager/User access controls.
 
-Pipeline:
-
-`Query → Planner → Hybrid Retrieval → Verification → Synthesis → Citations`
-
-Includes:
-
-* LangGraph multi-agent orchestration
-* Qdrant semantic retrieval
-* Elasticsearch keyword retrieval
-* Reciprocal Rank Fusion
-* Retrieval verification
-* Streaming responses
-* PostgreSQL
-* Redis
-* RBAC
-* GitHub / Jira / Slack / Confluence-style connectors
-
-`LangGraph` `RAG` `Qdrant` `Elasticsearch` `FastAPI` `PostgreSQL` `Redis`
+`Python` `LangGraph` `FastAPI` `Qdrant` `Elasticsearch` `PostgreSQL` `Redis` `Next.js` `TypeScript`
 
 ---
 
-# 🧰 Engineering Stack
+## 🧭 How I engineer reliable AI
 
-### AI / LLM
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-Agent%20Orchestration-black)
-![RAG](https://img.shields.io/badge/RAG-Hybrid%20Retrieval-purple)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white)
-
-### Backend & Data
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat\&logo=redis\&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat\&logo=apachekafka)
-![Qdrant](https://img.shields.io/badge/Qdrant-Vector%20DB-red)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat\&logo=elasticsearch)
-
-### Frontend & Infrastructure
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat\&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat\&logo=githubactions\&logoColor=white)
-
----
-
-# 🧩 What I Like Building
-
-```text
-LLM / Agent
-     ↓
-Planning & Orchestration
-     ↓
-Deterministic Policy Layer
-     ↓
-Tools / APIs
-     ↓
-PostgreSQL · Redis · Kafka · Vector DB
-     ↓
-Evaluation · Observability · Reliability
+```mermaid
+flowchart LR
+    A["LLM / Agent"] --> B["Plan and orchestrate"]
+    B --> C{"Authorize"}
+    C -->|Allowed| D["Typed tools and APIs"]
+    C -->|High risk| E["Human approval"]
+    E --> D
+    D --> F[("Durable state")]
+    D --> G["Evaluation, traces, and audit"]
 ```
 
-I am particularly interested in engineering problems around:
+## 🧰 Technical focus
 
-* Agent reliability
-* Agent evaluation
-* Tool-calling systems
-* Production RAG
-* AI security
-* Distributed systems
-* Event-driven architecture
-* Backend infrastructure
-* LLM observability
-* Human-in-the-loop AI systems
-
----
-
-## 📫 Let's Connect
-
-I'm interested in working with teams building **AI infrastructure, agent systems, developer platforms, backend systems and production LLM applications**.
-
-**GitHub:** [github.com/musi22](https://github.com/musi22)
-**LinkedIn:** [Rashmi Shaw](https://www.linkedin.com/in/rashmi-shaw-92b444230)
-**LeetCode:** [rinki_2005](https://leetcode.com/u/rinki_2005)
+| AI and agents | Backend and data | Systems and delivery |
+|---|---|---|
+| LangGraph, RAG, tool calling, evaluation, retrieval verification | Python, FastAPI, SQLAlchemy, PostgreSQL, Redis, Qdrant, Elasticsearch | Kafka/Redpanda, WebSockets, Docker, Prometheus, Grafana, GitHub Actions |
 
 ---
 
 <div align="center">
 
 ### Building AI systems that work beyond the demo. ⚡
+
+[Let's connect](https://www.linkedin.com/in/rashmi-shaw-92b444230) · [Explore my projects](https://github.com/musi22) · [LeetCode](https://leetcode.com/u/rinki_2005/)
 
 </div>
 
