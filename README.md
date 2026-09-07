@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Rashmi Shaw — AI and backend engineer" src="https://capsule-render.vercel.app/api?type=pulse&amp;color=0:0D1117,50:1F6FEB,100:8250DF&amp;height=180&amp;section=header&amp;text=Rashmi%20Shaw&amp;fontSize=42&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=40&amp;desc=AI%20%2F%20Backend%20Engineer%20%C2%B7%20Agent%20Systems&amp;descSize=18&amp;descAlignY=62">
+<img width="100%" alt="Rashmi Shaw — AI and backend engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:1F6FEB,100:8250DF&amp;height=180&amp;section=header&amp;text=Rashmi%20Shaw&amp;fontSize=42&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20%2F%20Backend%20Engineer%20%C2%B7%20Agent%20Systems&amp;descSize=18&amp;descAlignY=58">
 
 # Hi, I'm Rashmi Shaw 👋
 
