@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-labelledby="title desc">
+  <title id="title">Animated production AI workflow</title>
+  <desc id="desc">A request moves through planning, guardrails, tools, and verification to produce grounded evidence.</desc>
+
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f8ff"/>
+      <stop offset="1" stop-color="#eef8ff"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8250df"/>
+      <stop offset="0.5" stop-color="#0969da"/>
+      <stop offset="1" stop-color="#00a4bd"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a475f9"/>
+      <stop offset="1" stop-color="#39d0ff"/>
+    </linearGradient>
+    <filter id="glow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#3d8bfd"/>
+    </marker>
+    <style>
+      .bg { fill: url(#panel); stroke: #d8e2f0; }
+      .eyebrow { fill: #57606a; font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; }
+      .node { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.5; }
+      .node-title { fill: #1f2328; font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .node-copy { fill: #656d76; font: 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .rail { fill: none; stroke: url(#rail); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 10; marker-end: url(#arrow); animation: dash 5s linear infinite; }
+      .accent { fill: url(#rail); }
+      .halo { fill: #0969da; opacity: .16; transform-box: fill-box; transform-origin: center; animation: breathe 2.4s ease-in-out infinite; }
+      .pulse { fill: url(#pulse); filter: url(#glow); }
+      @keyframes dash { to { stroke-dashoffset: -90; } }
+      @keyframes breathe { 50% { transform: scale(1.35); opacity: .05; } }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #0d1117; stroke: #30363d; }
+        .eyebrow { fill: #8b949e; }
+        .node { fill: #161b22; stroke: #30363d; }
+        .node-title { fill: #f0f6fc; }
+        .node-copy { fill: #8b949e; }
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="1" y="1" width="1098" height="248" rx="24"/>
+  <text class="eyebrow" x="38" y="42">PRODUCTION AI • CONTROLLED END TO END</text>
+
+  <path class="rail" d="M194 139 H242 M398 139 H446 M602 139 H650 M806 139 H854"/>
+
+  <circle class="pulse" r="5">
+    <animateMotion dur="4.8s" repeatCount="indefinite" path="M194 139 H1054"/>
+  </circle>
+  <circle class="pulse" r="4" opacity=".7">
+    <animateMotion begin="-2.4s" dur="4.8s" repeatCount="indefinite" path="M194 139 H1054"/>
+  </circle>
+
+  <g transform="translate(38 84)">
+    <rect class="node" width="156" height="110" rx="16"/>
+    <rect class="accent" width="6" height="110" rx="3"/>
+    <circle class="halo" cx="26" cy="29" r="12"/>
+    <circle fill="#8250df" cx="26" cy="29" r="5"/>
+    <text class="node-title" x="22" y="60">Request</text>
+    <text class="node-copy" x="22" y="82">Intent + context</text>
+  </g>
+
+  <g transform="translate(242 84)">
+    <rect class="node" width="156" height="110" rx="16"/>
+    <rect class="accent" width="6" height="110" rx="3"/>
+    <circle class="halo" cx="26" cy="29" r="12" style="animation-delay:.35s"/>
+    <circle fill="#6f5bd3" cx="26" cy="29" r="5"/>
+    <text class="node-title" x="22" y="60">Plan</text>
+    <text class="node-copy" x="22" y="82">Route + retrieve</text>
+  </g>
+
+  <g transform="translate(446 84)">
+    <rect class="node" width="156" height="110" rx="16"/>
+    <rect class="accent" width="6" height="110" rx="3"/>
+    <circle class="halo" cx="26" cy="29" r="12" style="animation-delay:.7s"/>
+    <circle fill="#0969da" cx="26" cy="29" r="5"/>
+    <text class="node-title" x="22" y="60">Guardrails</text>
+    <text class="node-copy" x="22" y="82">Policy + approval</text>
+  </g>
+
+  <g transform="translate(650 84)">
+    <rect class="node" width="156" height="110" rx="16"/>
+    <rect class="accent" width="6" height="110" rx="3"/>
+    <circle class="halo" cx="26" cy="29" r="12" style="animation-delay:1.05s"/>
+    <circle fill="#1689c7" cx="26" cy="29" r="5"/>
+    <text class="node-title" x="22" y="60">Tools</text>
+    <text class="node-copy" x="22" y="82">Typed execution</text>
+  </g>
+
+  <g transform="translate(854 84)">
+    <rect class="node" width="208" height="110" rx="16"/>
+    <rect class="accent" width="6" height="110" rx="3"/>
+    <circle class="halo" cx="26" cy="29" r="12" style="animation-delay:1.4s"/>
+    <circle fill="#00a4bd" cx="26" cy="29" r="5"/>
+    <text class="node-title" x="22" y="60">Verified result</text>
+    <text class="node-copy" x="22" y="82">Evidence + audit trail</text>
+  </g>
+
+</svg>
+
