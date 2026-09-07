@@ -1,13 +1,15 @@
 <div align="center">
 
+<img width="100%" alt="Rashmi Shaw — AI and backend engineer" src="https://capsule-render.vercel.app/api?type=pulse&amp;color=0:0D1117,50:1F6FEB,100:8250DF&amp;height=180&amp;section=header&amp;text=Rashmi%20Shaw&amp;fontSize=42&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=40&amp;desc=AI%20%2F%20Backend%20Engineer%20%C2%B7%20Agent%20Systems&amp;descSize=18&amp;descAlignY=62">
+
 # Hi, I'm Rashmi Shaw 👋
 
 **AI / Backend Engineer · Agent Systems · RAG · Distributed Systems**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=700&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+AI+agents;Engineering+scalable+backend+systems;Turning+research+into+production">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=700&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+AI+agents;Engineering+scalable+backend+systems;Turning+research+into+production">
-  <img alt="Animated highlights: Building trustworthy AI agents; engineering scalable backend systems; turning research into production." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=700&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+AI+agents;Engineering+scalable+backend+systems;Turning+research+into+production">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2300&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;letterSpacing=1px&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+agent+systems;Engineering+event-driven+backends;Grounding+RAG+with+verification;Shipping+AI+beyond+the+demo">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2300&amp;pause=900&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;letterSpacing=1px&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+agent+systems;Engineering+event-driven+backends;Grounding+RAG+with+verification;Shipping+AI+beyond+the+demo">
+  <img alt="Animated highlights: Building trustworthy agent systems; engineering event-driven backends; grounding RAG with verification; shipping AI beyond the demo." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2300&amp;pause=900&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;letterSpacing=1px&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+agent+systems;Engineering+event-driven+backends;Grounding+RAG+with+verification;Shipping+AI+beyond+the+demo">
 </picture>
 
 I build production-minded AI systems where models work with tools, policies, databases, and streaming infrastructure — with the safeguards and evidence needed to trust them.
@@ -26,16 +28,14 @@ I build production-minded AI systems where models work with tools, policies, dat
 
 - **Agent engineering:** LangGraph workflows, tool calling, deterministic authorization, human approvals, retrieval verification, evaluation gates, and audit trails.
 - **Backend and distributed systems:** FastAPI services backed by PostgreSQL, Redis, Kafka/Redpanda, WebSockets, vector databases, and search infrastructure.
-- **End-to-end ownership:** Data model, API, orchestration, frontend, tests, observability, benchmarks, and deployment.
-- **Foundation:** B.Tech in Computer Engineering, with a focus on systems that are measurable, secure, and useful in production.
+- **End-to-end ownership:** Data models, APIs, orchestration, frontend, testing, observability, and deployment.
+- **Foundation:** B.Tech in Computer Engineering, with a focus on secure, dependable systems built for production.
 
-## 📊 Proof at a glance
+## ✨ Engineering focus
 
-| Reliable agents | Real-time systems | Production scope |
+| Trustworthy AI | Intelligent backends | Product delivery |
 |:---:|:---:|:---:|
-| **100% task success** and **0% unauthorized actions** across 20 seeded scenarios | **10,000 events/sec**, **17.09 ms p95**, and zero dropped events in a repository load benchmark | Agents, APIs, databases, UI, evaluation, telemetry, tests, and deployment |
-
-<sub>Benchmarks above are reproducible, repository-reported test results; the project links below include the implementation and evidence.</sub>
+| Guardrails, approvals, evaluation, and auditability | Event-driven APIs, streaming pipelines, retrieval, and durable data | Architecture, implementation, testing, telemetry, and deployment |
 
 ---
 
@@ -45,11 +45,11 @@ I build production-minded AI systems where models work with tools, policies, dat
 
 [Live console](https://enterprise-ai-web-production.up.railway.app) · [API docs](https://enterprise-ai-api-production.up.railway.app/docs) · [Source](https://github.com/musi22/enterprise-agent-trust-platform)
 
-A production-style reliability and evaluation platform comparing an unprotected commerce agent with a governed architecture.
+A production-style trust and evaluation layer for commerce agents, with policy-enforced execution and traceable evidence.
 
 - Designed a **9-node LangGraph state machine** separating planning, authorization, execution, validation, recovery, evidence, and completion.
 - Added RBAC and tenant boundaries, human approval for high-risk actions, idempotent writes, bounded retries, and a **SHA-256 hash-chain audit ledger**.
-- Across 20 seeded repository scenarios, the guarded agent achieved **100% task success vs 60% for the baseline**, with **0% unauthorized actions**.
+- Engineered a governed execution path that validates permissions, requires approval for sensitive actions, and records tamper-evident evidence.
 
 `Python` `LangGraph` `FastAPI` `Async SQLAlchemy` `PostgreSQL` `Redis` `Next.js` `Kafka/Redpanda` `Docker`
 
@@ -57,11 +57,10 @@ A production-style reliability and evaluation platform comparing an unprotected 
 
 ### ⚡ [StreamAlpha](https://github.com/musi22/StreamAlpha)
 
-An event-driven market analytics platform and quantitative AI copilot built for high-frequency, browser-delivered updates.
+An event-driven market analytics platform and quantitative AI copilot delivering live insights to the browser.
 
 - Built the full path: **market feed → Kafka/Redpanda → FastAPI → Redis/PostgreSQL → WebSockets → browser**.
-- Moved FINOS Perspective WebAssembly processing off the main thread and added Prometheus/Grafana telemetry plus explicit backpressure handling.
-- The repository load benchmark sustained **10,000 events/sec at 17.09 ms p95 with zero dropped events**.
+- Built a resilient streaming pipeline with WebAssembly workers, explicit backpressure controls, and Prometheus/Grafana observability.
 
 `Python` `FastAPI` `Kafka` `WebSockets` `Redis` `PostgreSQL` `Next.js` `TypeScript` `WebAssembly`
 
@@ -91,18 +90,11 @@ A multi-agent RAG platform that turns code, tickets, documents, chat, and PDFs i
 
 ---
 
-## 🧭 How I engineer reliable AI
+## 🧭 From prompt to proof
 
-```mermaid
-flowchart LR
-    A["LLM / Agent"] --> B["Plan and orchestrate"]
-    B --> C{"Authorize"}
-    C -->|Allowed| D["Typed tools and APIs"]
-    C -->|High risk| E["Human approval"]
-    E --> D
-    D --> F[("Durable state")]
-    D --> G["Evaluation, traces, and audit"]
-```
+<p align="center">
+  <img width="100%" alt="Animated agent workflow moving from a user request through planning, guardrails, tools, and verified evidence." src="https://raw.githubusercontent.com/musi22/musi22/main/assets/agent-system-flow.svg">
+</p>
 
 ## 🧰 Technical focus
 
