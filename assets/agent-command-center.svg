@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">Rashmi Shaw's animated agent command center</title>
+  <desc id="desc">A terminal-inspired animation showing an AI request moving through planning, retrieval, authorization, tool execution, verification, and auditing.</desc>
+  <defs>
+    <linearGradient id="terminal-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#10182a"/><stop offset="1" stop-color="#15102b"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/><stop offset="0.5" stop-color="#a371f7"/><stop offset="1" stop-color="#39d0ff"/>
+    </linearGradient>
+    <filter id="glow" x="-250%" y="-250%" width="600%" height="600%">
+      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .frame{fill:url(#terminal-bg);stroke:#30363d;stroke-width:2}.topbar{fill:#161b22}
+      .chrome{fill:#8b949e;font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.8px}
+      .prompt{fill:#7ee787;font:600 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .command{fill:#e6edf3;font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;clip-path:inset(0 100% 0 0);animation:typing 8s steps(52,end) infinite}
+      .cursor{fill:#58a6ff;animation:cursor 1s step-end infinite}.rail{stroke:url(#signal);stroke-width:3;stroke-linecap:round;opacity:.75}
+      .stage rect.shell{fill:#161b22;stroke:#30363d;stroke-width:1.5}.stage rect.accent{fill:url(#signal)}
+      .stage text.label{fill:#f0f6fc;font:700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      .stage text.detail{fill:#8b949e;font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      .s1{animation:s1 8s ease-in-out infinite}.s2{animation:s2 8s ease-in-out infinite}.s3{animation:s3 8s ease-in-out infinite}
+      .s4{animation:s4 8s ease-in-out infinite}.s5{animation:s5 8s ease-in-out infinite}.s6{animation:s6 8s ease-in-out infinite}
+      .runner{fill:#fff;filter:url(#glow)}.status{fill:#8b949e;font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;opacity:0}
+      .ok1{animation:ok1 8s ease infinite}.ok2{animation:ok2 8s ease infinite}.ok3{animation:ok3 8s ease infinite}
+      .ready{fill:#7ee787;font:700 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:1.2px;animation:ready 8s ease infinite}
+      .meta{fill:#6e7681;font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      @keyframes typing{0%,5%{clip-path:inset(0 100% 0 0)}28%,92%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+      @keyframes cursor{0%,48%{opacity:1}49%,100%{opacity:0}}
+      @keyframes s1{0%,7%,25%,100%{opacity:.5;filter:none}11%,20%{opacity:1;filter:url(#glow)}}
+      @keyframes s2{0%,18%,36%,100%{opacity:.5;filter:none}22%,31%{opacity:1;filter:url(#glow)}}
+      @keyframes s3{0%,29%,47%,100%{opacity:.5;filter:none}33%,42%{opacity:1;filter:url(#glow)}}
+      @keyframes s4{0%,40%,58%,100%{opacity:.5;filter:none}44%,53%{opacity:1;filter:url(#glow)}}
+      @keyframes s5{0%,51%,69%,100%{opacity:.5;filter:none}55%,64%{opacity:1;filter:url(#glow)}}
+      @keyframes s6{0%,62%,80%,100%{opacity:.5;filter:none}66%,75%{opacity:1;filter:url(#glow)}}
+      @keyframes ok1{0%,69%{opacity:0;transform:translateY(5px)}73%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+      @keyframes ok2{0%,75%{opacity:0;transform:translateY(5px)}79%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+      @keyframes ok3{0%,81%{opacity:0;transform:translateY(5px)}85%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+      @keyframes ready{0%,84%{opacity:.25}88%,94%{opacity:1}100%{opacity:.25}}
+      @media (prefers-reduced-motion:reduce){.command{animation:none;clip-path:none}.cursor,.runner{display:none}.stage{animation:none;opacity:1;filter:none}.status,.ready{animation:none;opacity:1;transform:none}}
+    </style>
+  </defs>
+  <rect class="frame" x="1" y="1" width="998" height="328" rx="18"/>
+  <path class="topbar" d="M19 1 H981 A18 18 0 0 1 999 19 V50 H1 V19 A18 18 0 0 1 19 1Z"/>
+  <circle cx="25" cy="25" r="6" fill="#ff7b72"/><circle cx="46" cy="25" r="6" fill="#d29922"/><circle cx="67" cy="25" r="6" fill="#3fb950"/>
+  <text class="chrome" x="500" y="30" text-anchor="middle">agent-command-center — production</text>
+  <text class="prompt" x="35" y="89">rashmi@agent-lab:~$</text><text class="command" x="242" y="89">deploy --policy=strict --grounded --trace=on</text>
+  <rect class="cursor" x="692" y="72" width="10" height="21" rx="1"/>
+  <line class="rail" x1="92" y1="157" x2="908" y2="157"/>
+  <circle class="runner" r="5"><animateMotion begin=".7s" dur="5.4s" repeatCount="indefinite" path="M92 157 H908"/></circle>
+  <g class="stage s1" transform="translate(26 122)"><rect class="shell" width="132" height="70" rx="12"/><rect class="accent" width="5" height="70" rx="2.5"/><text class="label" x="18" y="31">PLAN</text><text class="detail" x="18" y="50">intent + route</text></g>
+  <g class="stage s2" transform="translate(188 122)"><rect class="shell" width="132" height="70" rx="12"/><rect class="accent" width="5" height="70" rx="2.5"/><text class="label" x="18" y="31">RETRIEVE</text><text class="detail" x="18" y="50">hybrid context</text></g>
+  <g class="stage s3" transform="translate(350 122)"><rect class="shell" width="132" height="70" rx="12"/><rect class="accent" width="5" height="70" rx="2.5"/><text class="label" x="18" y="31">AUTHORIZE</text><text class="detail" x="18" y="50">policy + approval</text></g>
+  <g class="stage s4" transform="translate(512 122)"><rect class="shell" width="132" height="70" rx="12"/><rect class="accent" width="5" height="70" rx="2.5"/><text class="label" x="18" y="31">EXECUTE</text><text class="detail" x="18" y="50">typed tools</text></g>
+  <g class="stage s5" transform="translate(674 122)"><rect class="shell" width="132" height="70" rx="12"/><rect class="accent" width="5" height="70" rx="2.5"/><text class="label" x="18" y="31">VERIFY</text><text class="detail" x="18" y="50">grounded output</text></g>
+  <g class="stage s6" transform="translate(836 122)"><rect class="shell" width="138" height="70" rx="12"/><rect class="accent" width="5" height="70" rx="2.5"/><text class="label" x="18" y="31">AUDIT</text><text class="detail" x="18" y="50">evidence trail</text></g>
+  <text class="status ok1" x="42" y="238"><tspan fill="#7ee787">✓</tspan> policy passed</text>
+  <text class="status ok2" x="350" y="238"><tspan fill="#7ee787">✓</tspan> grounded response</text>
+  <text class="status ok3" x="720" y="238"><tspan fill="#7ee787">✓</tspan> evidence logged</text>
+  <line x1="28" y1="268" x2="972" y2="268" stroke="#21262d"/><circle cx="42" cy="298" r="5" fill="#3fb950"/>
+  <text class="ready" x="56" y="302">SYSTEM READY</text><text class="meta" x="958" y="302" text-anchor="end">guardrails:on · citations:on · audit:on</text>
+</svg>
+
