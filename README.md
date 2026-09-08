@@ -1,16 +1,10 @@
 <div align="center">
 
-<img width="100%" alt="Rashmi Shaw — AI and backend engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:1F6FEB,100:8250DF&amp;height=180&amp;section=header&amp;text=Rashmi%20Shaw&amp;fontSize=42&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20%2F%20Backend%20Engineer%20%C2%B7%20Agent%20Systems&amp;descSize=18&amp;descAlignY=58">
-
 # Hi, I'm Rashmi Shaw 👋
 
 **AI / Backend Engineer · Agent Systems · RAG · Distributed Systems**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2300&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;letterSpacing=1px&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+agent+systems;Engineering+event-driven+backends;Grounding+RAG+with+verification;Shipping+AI+beyond+the+demo">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2300&amp;pause=900&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;letterSpacing=1px&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+agent+systems;Engineering+event-driven+backends;Grounding+RAG+with+verification;Shipping+AI+beyond+the+demo">
-  <img alt="Animated highlights: Building trustworthy agent systems; engineering event-driven backends; grounding RAG with verification; shipping AI beyond the demo." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2300&amp;pause=900&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;letterSpacing=1px&amp;width=760&amp;height=45&amp;lines=Building+trustworthy+agent+systems;Engineering+event-driven+backends;Grounding+RAG+with+verification;Shipping+AI+beyond+the+demo">
-</picture>
+<img width="100%" alt="Animated agent command center showing planning, retrieval, authorization, tool execution, verification, and auditing." src="https://raw.githubusercontent.com/musi22/musi22/main/assets/agent-command-center.svg">
 
 I build production-minded AI systems where models work with tools, policies, databases, and streaming infrastructure — with the safeguards and evidence needed to trust them.
 
